@@ -1,0 +1,61 @@
+name: Hata bildirimi / Bug report
+description: Bir sorunu bildirin / Report a problem
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Lütfen aşağıdaki bilgileri doldurun. / Please fill in the details below.
+  - type: dropdown
+    id: os
+    attributes:
+      label: İşletim sistemi / Operating system
+      options:
+        - Windows 11
+        - Windows 10
+        - macOS (Apple silicon)
+        - macOS (Intel)
+        - Linux Mint
+        - Ubuntu
+        - Diğer / Other
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: EchoSmith sürümü / version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: Nasıl çalıştırıyorsunuz? / How are you running it?
+      options:
+        - Hazır paket (Releases) / Prebuilt package
+        - Kaynaktan (python app.py) / From source
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Ne oldu? Ne bekliyordunuz? / What happened? What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Adımlar / Steps to reproduce
+      placeholder: |
+        1. ...
+        2. ...
+  - type: input
+    id: media
+    attributes:
+      label: Dosya bilgisi / Media info (isteğe bağlı)
+      placeholder: "mp4, 1920x1080, 48 kHz stereo, ~30 sn"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Hata mesajı / ekran görüntüsü / Error message or screenshot (isteğe bağlı)
+      render: shell

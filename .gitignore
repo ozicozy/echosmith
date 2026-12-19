@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Test / geçici
+*.log
+/tmp/
+dist/
+build/
+*.spec.bak
+
+# Paketleme: indirilen gömülü ffmpeg ikilileri depoya girmez
+packaging/vendor/
+bin/
+
+# Editör / işletim sistemi
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Derleme çıktıları
+release/
