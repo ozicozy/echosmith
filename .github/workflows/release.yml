@@ -24,7 +24,7 @@ jobs:
             asset: Linux-x64
           - os: windows-latest
             asset: Windows-x64
-          - os: macos-14
+          - os: macos-15
             asset: macOS-arm64
           - os: macos-15-intel
             asset: macOS-x64
