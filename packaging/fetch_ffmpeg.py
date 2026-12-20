@@ -23,6 +23,17 @@ import urllib.request
 import zipfile
 from pathlib import Path
 
+def _utf8_console() -> None:
+    """Windows konsolu cp1252 olsa bile Türkçe karakterli log satırları hata vermesin."""
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except Exception:
+            pass
+
+
+_utf8_console()
+
 REPO_ROOT = Path(__file__).resolve().parent.parent
 BTBN_LATEST = "https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/"
 BTBN_LINUX = BTBN_LATEST + "ffmpeg-n8.1-latest-linux64-gpl-8.1.tar.xz"
