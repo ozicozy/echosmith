@@ -16,10 +16,10 @@ Grab the package for your OS from the [**Releases**](https://github.com/ozicozy/
 
 | Your computer | File to download | Size |
 |---|---|---|
-| Windows 10/11 (64-bit) | `EchoSmith-1.0.0-Windows-x64.zip` | ~250 MB |
-| Mac (M1/M2/M3/M4) | `EchoSmith-1.0.0-macOS-arm64.zip` | ~220 MB |
-| Mac (Intel) | `EchoSmith-1.0.0-macOS-x64.zip` | ~220 MB |
-| Linux (Mint 21+, Ubuntu 22.04+) | `EchoSmith-1.0.0-Linux-x64.tar.gz` | ~260 MB |
+| Windows 10/11 (64-bit) | `EchoSmith-1.0.0-Windows-x64.zip` | ~235 MB |
+| Mac (M1/M2/M3/M4) | `EchoSmith-1.0.0-macOS-arm64.zip` | ~115 MB |
+| Mac (Intel) | `EchoSmith-1.0.0-macOS-x64.zip` | ~130 MB |
+| Linux (Mint 21+, Ubuntu 22.04+) | `EchoSmith-1.0.0-Linux-x64.tar.gz` | ~275 MB |
 
 - **Windows:** right-click the zip → *Extract All…* into a folder (e.g. `C:\EchoSmith`), then double-click `EchoSmith.exe`. If SmartScreen says "Windows protected your PC" → **More info → Run anyway**.
 - **macOS:** drag `EchoSmith.app` from the zip into **Applications**. On first launch right-click the app → **Open** → **Open** (the app is unsigned, so Gatekeeper complains once).
@@ -95,7 +95,7 @@ All DSP is done by an ffmpeg filter chain (`highpass`, `afftdn`, `agate`, `bass/
 
 - Echo reduction targets delayed echoes and moderate reverb; dense reverb overlapping the speech itself is only partly helped.
 - Builds are unsigned/not notarised (requires paid developer accounts).
-- Bundled ffmpeg builds include every codec, hence the ~250 MB packages.
+- Bundled ffmpeg builds include every codec, hence the ~115–275 MB packages.
 
 ## License
 

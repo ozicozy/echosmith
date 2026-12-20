@@ -35,7 +35,7 @@ Sayfanın altındaki **Assets** (dosyalar) listesinden bilgisayarınıza uyanı 
 
 **Mac'inizin hangi çip olduğunu nereden anlarım?** Sol üstteki elma logosu → "Bu Mac Hakkında". "Chip / Çip: Apple M1/M2/M3/M4" yazıyorsa `arm64`, "Processor / İşlemci: Intel" yazıyorsa `x64` sürümünü indirin.
 
-> Dosyalar büyüktür (~250 MB) çünkü ses işleme motoru ffmpeg ve gereken her şey paketin içine gömülüdür. İnternetten başka hiçbir şey indirmeniz gerekmeyecek.
+> Dosyalar büyüktür (~115–275 MB) çünkü ses işleme motoru ffmpeg ve gereken her şey paketin içine gömülüdür. İnternetten başka hiçbir şey indirmeniz gerekmeyecek.
 
 ---
 

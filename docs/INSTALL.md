@@ -35,7 +35,7 @@ Under **Assets**, download the file that matches your computer:
 
 **Which Mac chip do I have?** Apple menu (top-left) → *About This Mac*. If it says "Chip: Apple M1/M2/M3/M4", pick `arm64`; if it says "Processor: Intel", pick `x64`.
 
-> The files are large (~250 MB) because the audio engine (ffmpeg) and everything it needs is bundled inside. You will not need to download anything else.
+> The files are large (~115–275 MB) because the audio engine (ffmpeg) and everything it needs is bundled inside. You will not need to download anything else.
 
 ---
 

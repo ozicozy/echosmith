@@ -16,10 +16,10 @@ Video dosyanızı pencereye sürükleyin; küçük bir görüntü önizlemesi ve
 
 | Bilgisayarınız | İndireceğiniz dosya | Boyut |
 |---|---|---|
-| Windows 10/11 (64-bit) | `EchoSmith-1.0.0-Windows-x64.zip` | ~250 MB |
-| Mac (M1/M2/M3/M4) | `EchoSmith-1.0.0-macOS-arm64.zip` | ~220 MB |
-| Mac (Intel) | `EchoSmith-1.0.0-macOS-x64.zip` | ~220 MB |
-| Linux (Mint 21+, Ubuntu 22.04+) | `EchoSmith-1.0.0-Linux-x64.tar.gz` | ~260 MB |
+| Windows 10/11 (64-bit) | `EchoSmith-1.0.0-Windows-x64.zip` | ~235 MB |
+| Mac (M1/M2/M3/M4) | `EchoSmith-1.0.0-macOS-arm64.zip` | ~115 MB |
+| Mac (Intel) | `EchoSmith-1.0.0-macOS-x64.zip` | ~130 MB |
+| Linux (Mint 21+, Ubuntu 22.04+) | `EchoSmith-1.0.0-Linux-x64.tar.gz` | ~275 MB |
 
 - **Windows:** Zip'i sağ tık → "Tümünü ayıkla" ile bir klasöre çıkarın (örn. `C:\EchoSmith`), `EchoSmith.exe`'ye çift tıklayın. "Windows korumalı bilgisayarınızı korudu" derse → **Ek bilgi → Yine de çalıştır**.
 - **macOS:** Zip'ten çıkan `EchoSmith.app` dosyasını **Uygulamalar** klasörüne sürükleyin. İlk açılışta uygulamaya sağ tık → **Aç** → **Aç**. ("Geliştirici doğrulanamadı" uyarısı imzasız olduğu içindir.)
@@ -74,7 +74,7 @@ Ses işleme tamamen [ffmpeg](https://ffmpeg.org/) filtre zinciriyle yapılır (`
 
 - Yankı azaltma, sabit/gecikmeli eko ve orta seviye reverb'de etkilidir; konuşmayla tamamen üst üste binen yoğun reverb'de sınırlıdır.
 - Uygulama imzasız ve notarize edilmemiştir (ücretli geliştirici hesapları gerektirir).
-- Hazır paketlerdeki ffmpeg derlemeleri tüm codec'leri içerdiğinden paketler büyüktür (~250 MB); ileride daha küçük özel bir derleme düşünülebilir.
+- Hazır paketlerdeki ffmpeg derlemeleri tüm codec'leri içerdiğinden paketler büyüktür (~115–275 MB); ileride daha küçük özel bir derleme düşünülebilir.
 - Arayüz şu an Türkçe'dir; İngilizce çeviri katkılarına açıktır.
 
 ## Lisans
